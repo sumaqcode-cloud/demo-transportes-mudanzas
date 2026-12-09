@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Transporte de carga">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2a42"/>
+      <stop offset="1" stop-color="#3f5c8a"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9a84d"/>
+      <stop offset="1" stop-color="#ef8018"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="490" cy="120" r="140" fill="#ffffff" opacity="0.05"/>
+  <g stroke="#ffffff" stroke-opacity="0.07" stroke-width="2">
+    <path d="M0 470H600M100 0V470M500 0V470"/>
+  </g>
+
+  <rect x="0" y="470" width="600" height="12" fill="#f28c28"/>
+  <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="7" stroke-linecap="round" stroke-dasharray="34 26">
+    <path d="M34 520H566"/>
+  </g>
+
+  <!-- Camión -->
+  <g>
+    <rect x="78" y="232" width="300" height="196" rx="14" fill="#ffffff"/>
+    <rect x="78" y="232" width="300" height="30" rx="14" fill="#eef3fa"/>
+    <rect x="78" y="348" width="300" height="24" fill="url(#orange)"/>
+    <rect x="108" y="280" width="120" height="52" rx="8" fill="#eef3fa"/>
+    <rect x="128" y="298" width="80" height="8" rx="4" fill="#c3d3e6"/>
+    <rect x="128" y="314" width="54" height="7" rx="3" fill="#d7e5f5"/>
+
+    <path d="M378 286h66l58 66v76H378z" fill="url(#orange)"/>
+    <path d="M390 300h46l40 46H390z" fill="#1b2a42"/>
+    <path d="M400 310h32l28 32h-60z" fill="#8fb2d9" opacity="0.55"/>
+    <rect x="478" y="398" width="20" height="10" rx="5" fill="#fff3e2" opacity="0.8"/>
+
+    <rect x="78" y="424" width="424" height="18" rx="8" fill="#1b2a42"/>
+    <circle cx="156" cy="444" r="40" fill="#16233a"/>
+    <circle cx="156" cy="444" r="18" fill="#dbe6f5"/>
+    <circle cx="342" cy="444" r="40" fill="#16233a"/>
+    <circle cx="342" cy="444" r="18" fill="#dbe6f5"/>
+    <circle cx="462" cy="444" r="40" fill="#16233a"/>
+    <circle cx="462" cy="444" r="18" fill="#dbe6f5"/>
+  </g>
+
+  <g stroke="#f28c28" stroke-width="10" stroke-linecap="round" opacity="0.9">
+    <path d="M86 164h84"/>
+    <path d="M56 196h64"/>
+    <path d="M104 228h44"/>
+  </g>
+</svg>

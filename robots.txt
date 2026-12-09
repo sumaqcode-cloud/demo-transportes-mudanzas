@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Reemplaza el dominio por el definitivo al publicar el sitio.
+Sitemap: https://transportemudanzasdelivery.pe/sitemap.xml
