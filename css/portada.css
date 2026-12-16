@@ -1,0 +1,112 @@
+/* Portada: el camión en ruta y el cotizador a la mano */
+:root {
+    --asfalto: #14171b;
+    --asfalto-2: #1f242b;
+    --senal: #f28c28;
+    --linea: #f4c430;
+    --font-ruta: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+}
+
+/* Cabecera oscura, como la cabina */
+.site-header { background: rgba(20, 23, 27, .96); }
+.site-header.is-scrolled { border-bottom-color: rgba(255, 255, 255, .08); box-shadow: 0 6px 24px rgba(0, 0, 0, .35); }
+.business-name { color: #fff; font-family: var(--font-ruta); font-size: 1.25rem; font-weight: 800; letter-spacing: .01em; }
+.tagline { color: #a9b0ba; }
+.main-nav a:not(.nav-cta) { color: #e6e9ee; }
+.main-nav a:not(.nav-cta):hover { color: #fff; }
+.menu-toggle span { background: #fff; }
+@media (max-width: 991px) {
+    .main-nav { background: var(--asfalto); }
+    .main-nav a:not(.nav-cta) { color: #fff; border-color: rgba(255, 255, 255, .1); }
+}
+
+.hero {
+    position: relative;
+    padding: 0;
+    min-height: min(calc(100svh - 74px), 800px);
+    display: flex;
+    align-items: stretch;
+    background: var(--asfalto);
+    color: #fff;
+    overflow: hidden;
+}
+.hero-bg { position: absolute; inset: 0; }
+.hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 40% 55%; }
+.hero-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(10, 12, 15, .78) 0%, rgba(10, 12, 15, .25) 48%, rgba(10, 12, 15, .55) 100%),
+                linear-gradient(0deg, rgba(10, 12, 15, .7) 0%, rgba(10, 12, 15, 0) 45%);
+}
+
+.hero .hero-grid {
+    position: relative;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 48px;
+    align-items: end;
+    padding-top: 56px;
+    padding-bottom: 56px;
+}
+
+.hero h1 {
+    margin: 0 0 16px;
+    font-family: var(--font-ruta);
+    font-weight: 900;
+    font-size: clamp(3rem, 6.4vw, 5.8rem);
+    line-height: .9;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    color: #fff;
+    max-width: 12ch;
+}
+.hero .hero-copy { color: #d5dae1; font-size: 1.08rem; max-width: 46ch; margin: 0; }
+
+/* Cotizador */
+.quote {
+    background: #fff;
+    color: var(--text-main);
+    border-radius: 6px;
+    border-top: 6px solid var(--senal);
+    padding: 22px 22px 20px;
+    display: grid;
+    gap: 14px;
+    box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .6);
+}
+.quote-title { margin: 0; font-family: var(--font-ruta); font-weight: 800; font-size: 1.9rem; line-height: 1; color: var(--asfalto); }
+.quote fieldset { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.quote legend { font-size: .82rem; font-weight: 600; color: var(--text-muted); margin-bottom: 8px; }
+.quote-what label { position: relative; cursor: pointer; }
+.quote-what input { position: absolute; opacity: 0; pointer-events: none; }
+.quote-what span { display: block; padding: 10px 10px; border: 2px solid var(--border-color); border-radius: 6px; font-weight: 700; font-size: .9rem; text-align: center; transition: border-color .2s, background .2s; }
+.quote-what input:checked + span { border-color: var(--asfalto); background: var(--asfalto); color: #fff; }
+.quote-what input:focus-visible + span { outline: 3px solid var(--senal); outline-offset: 2px; }
+.quote-route { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.quote-route label, .quote-date { display: grid; gap: 4px; font-size: .82rem; font-weight: 600; color: var(--text-muted); }
+.quote input[type="text"], .quote input[type="date"] { width: 100%; padding: 10px 11px; border: 2px solid var(--border-color); border-radius: 6px; font: inherit; font-size: .95rem; color: var(--text-main); background: #fff; }
+.quote input[type="text"]:focus, .quote input[type="date"]:focus { outline: none; border-color: var(--senal); }
+.quote-price { margin: 0; font-size: .88rem; color: var(--text-muted); }
+.quote-price b { font-family: var(--font-ruta); font-size: 1.5rem; color: var(--asfalto); margin-left: 4px; }
+.quote-btn { width: 100%; background: var(--senal); color: var(--asfalto); font-weight: 800; border-radius: 6px; padding: 14px 16px; border: 0; cursor: pointer; }
+.quote-btn:hover { background: #f9a84d; }
+
+/* Franja de datos debajo, sin iconos */
+.quick-info .info-item { padding-left: 0; }
+
+@media (max-width: 991px) {
+    .hero .hero-grid { grid-template-columns: 1fr; gap: 28px; padding-top: 44px; }
+    .quote { max-width: 460px; }
+}
+
+@media (max-width: 760px) {
+    .hero { display: block; min-height: 0; }
+    .hero-bg { height: 62svh; min-height: 380px; max-height: 560px; bottom: auto; }
+    .hero-bg::after { background: linear-gradient(0deg, rgba(20, 23, 27, 1) 0%, rgba(20, 23, 27, 0) 55%); }
+    .hero .hero-grid { padding-top: calc(clamp(380px, 62svh, 560px) - 120px); padding-bottom: 40px; }
+    .hero .hero-content, .quote { text-align: left; }
+    .hero-bg img { object-position: 50% 30%; }
+    .hero h1 { font-size: clamp(2.7rem, 13vw, 3.6rem); }
+    .quote-route { grid-template-columns: 1fr; }
+}

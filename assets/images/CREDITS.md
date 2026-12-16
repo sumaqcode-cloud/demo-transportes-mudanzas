@@ -1,6 +1,6 @@
-﻿# Créditos de las fotografías
+# Créditos de las fotografías
 
-Todas las fotos provienen de **Pexels** y se usan bajo la [licencia de Pexels](https://www.pexels.com/license/), que permite el uso gratuito, incluido el comercial.
+La portada (`hero/camion-ruta.webp`) es de **Unsplash** ([foto](https://unsplash.com/photos/3jG-UM8IZ40), licencia Unsplash). El resto de fotos provienen de **Pexels** y se usan bajo la [licencia de Pexels](https://www.pexels.com/license/), que permite el uso gratuito, incluido el comercial.
 
 > `social/og-image.jpg` es una composición propia creada a partir de la foto del hero (`hero/hero.jpg`) y el logo de la marca.
 

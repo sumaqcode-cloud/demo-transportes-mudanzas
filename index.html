@@ -46,11 +46,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://maps.google.com">
     <link rel="dns-prefetch" href="https://maps.gstatic.com">
-    <link rel="preload" as="image" href="assets/images/hero/hero.jpg" fetchpriority="high">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="assets/images/hero/camion-ruta.webp" media="(min-width: 761px)">
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/portada.css">
 
     <!-- Datos estructurados -->
     <script type="application/ld+json">
@@ -197,38 +198,47 @@
         </noscript>
 
         <section class="hero">
+            <picture class="hero-bg">
+                <source media="(max-width: 760px)" srcset="assets/images/hero/camion-ruta-900.webp">
+                <img src="assets/images/hero/camion-ruta.webp" alt="Camión de carga con las luces encendidas en una carretera de montaña" width="2000" height="1333" fetchpriority="high">
+            </picture>
             <div class="container hero-grid">
                 <div class="hero-content">
-                    <p class="eyebrow">Servicios Integrales</p>
-                    <h1>Tu solución completa para <em>transportes y mudanzas.</em></h1>
-                    <p class="hero-copy">Ofrecemos un servicio completo de transporte, mudanzas y delivery con equipamiento seguro y personalización a medida para cada cliente.</p>
-                    <div class="hero-actions">
-                        <a href="#servicios" class="button button-primary">Ver Servicios</a>
-                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button button-outline" data-whatsapp="general">Consultar Cotización</a>
+                    <h1>Tu mudanza, de puerta a puerta y sin un rayón.</h1>
+                    <p class="hero-copy">Mudanzas, carga y delivery en Arequipa y a todo el sur. Embalamos, cargamos y llegamos a la hora.</p>
+                </div>
+                <form class="quote" id="quote" novalidate>
+                    <h2 class="quote-title">Cotiza en un minuto</h2>
+                    <fieldset class="quote-what">
+                        <legend>¿Qué vas a mover?</legend>
+                        <label><input type="radio" name="what" value="Unas cuantas cosas" data-from="90" checked><span>Unas cosas</span></label>
+                        <label><input type="radio" name="what" value="Departamento de 1 o 2 habitaciones" data-from="280"><span>Depa 1–2 hab.</span></label>
+                        <label><input type="radio" name="what" value="Casa de 3 habitaciones o más" data-from="520"><span>Casa 3+ hab.</span></label>
+                        <label><input type="radio" name="what" value="Oficina o local" data-from="450"><span>Oficina</span></label>
+                    </fieldset>
+                    <div class="quote-route">
+                        <label>Desde<input type="text" name="from" placeholder="Ej. Cayma" autocomplete="off"></label>
+                        <label>Hasta<input type="text" name="to" placeholder="Ej. Cerro Colorado" autocomplete="off"></label>
                     </div>
-                </div>
-                <div class="hero-image">
-                    <img src="assets/images/hero/hero.jpg" alt="Colaborador de Transporte Mudanzas Delivery trasladando cajas junto a la van" width="1200" height="1000" fetchpriority="high" decoding="async" onerror="this.style.display='none'">
-                </div>
+                    <label class="quote-date">Fecha aproximada<input type="date" name="date"></label>
+                    <p class="quote-price">Referencial: <b data-quote-price>desde S/ 90</b></p>
+                    <button type="submit" class="button quote-btn">Pedir cotización por WhatsApp</button>
+                </form>
             </div>
         </section>
 
         <section class="quick-info">
             <div class="container quick-grid">
                 <div class="info-item">
-                    <span class="info-icon" aria-hidden="true">🚚</span>
                     <div><small>Servicios</small><strong>Completos</strong></div>
                 </div>
                 <div class="info-item">
-                    <span class="info-icon" aria-hidden="true">🕒</span>
                     <div><small>Horario</small><strong data-config="scheduleSummary">Lun - Sáb: 8 AM - 8 PM</strong></div>
                 </div>
                 <a href="tel:+51945625991" class="info-item" data-phone-link>
-                    <span class="info-icon" aria-hidden="true">📞</span>
                     <div><small>Llámanos</small><strong data-config="phoneDisplay">+51&nbsp;945&nbsp;625&nbsp;991</strong></div>
                 </a>
                 <div class="info-item">
-                    <span class="info-icon" aria-hidden="true">📍</span>
                     <div><small>Ubicación</small><strong data-config="address">Plaza de Armas, Arequipa</strong></div>
                 </div>
             </div>
@@ -408,6 +418,7 @@
     <script src="config/site-config.js"></script>
     <script src="js/main.js"></script>
     <script src="js/catalog.js"></script>
+    <script src="js/cotizador.js"></script>
     <script src="js/contact.js"></script>
 </body>
 </html>
