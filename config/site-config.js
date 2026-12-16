@@ -1,12 +1,12 @@
-﻿window.siteConfig = {
-    businessName: 'TRANSPORTE MUDANZAS DELIVERY',
-    tagline: 'Soluciones integrales.',
+window.siteConfig = {
+    businessName: 'Carga Misti',
+    tagline: 'Mudanzas y carga en Arequipa',
 
     phone: '51945625991',
     phoneDisplay: '+51 945 625 991',
     whatsapp: '51945625991',
 
-    email: 'contacto@transportemudanzas.pe',
+    email: 'contacto@cargamisti.pe',
     address: 'Plaza de Armas, Arequipa',
     city: 'Arequipa, Perú',
 
@@ -21,13 +21,13 @@
     scheduleSummary: 'Lun - Sáb: 8 AM - 8 PM',
 
     social: {
-        facebook: 'https://facebook.com/transportemudanzasdelivery',
-        instagram: 'https://instagram.com/transportemudanzasdelivery',
-        tiktok: 'https://tiktok.com/@transportemudanzasdelivery'
+        facebook: 'https://facebook.com/cargamisti',
+        instagram: 'https://instagram.com/cargamisti',
+        tiktok: 'https://tiktok.com/@cargamisti'
     },
 
-    aboutText: 'En Transporte Mudanzas Delivery ofrecemos servicios integrales con la máxima seguridad y puntualidad para tu transporte y mudanzas, además de un servicio de delivery rápido y confiable.',
-    footerText: 'Soluciones integrales para transporte, mudanzas y delivery con puntualidad y confiabilidad.',
+    aboutText: 'En Carga Misti ofrecemos servicios integrales con la máxima seguridad y puntualidad para tu transporte y mudanzas, además de un servicio de delivery rápido y confiable.',
+    footerText: 'Mudanzas, carga y delivery en Arequipa y el sur. Embalamos, cargamos y llegamos a la hora.',
 
     categories: [
         { id: 'mudanzas', name: 'Mudanzas', image: 'assets/images/categories/mudanzas.jpg' },
